@@ -27,10 +27,11 @@ export default defineConfig({
           items: [{ text: "PoC 홈", link: "/ai/poc/" }],
         },
         {
-          text: "Prompts",
+          text: "Guide",
           items: [
-            { text: "Prompts 홈", link: "/ai/prompts/" },
-            // { text: "Writing Prompt", link: "/ai/prompts/writing" },
+            { text: "AI 활용 가이드", link: "/ai/guide/" },
+            { text: "LLM 작동 원리", link: "/ai/guide/how-llm-works" },
+            { text: "고효율 활용 전략", link: "/ai/guide/high-efficiency-strategy" },
           ],
         },
       ],
